@@ -1,0 +1,11 @@
+# Configuration de Vercel
+# Ce fichier est optionnel mais recommandé pour assurer la cohérence du déploiement
+
+{
+  "buildCommand": "prisma generate && next build",
+  "installCommand": "npm install",
+  "env": {
+    "NEXTAUTH_SECRET": "@nextauth_secret",
+    "NEXTAUTH_URL": "@nextauth_url"
+  }
+}
